@@ -1,3 +1,5 @@
+<img width="970" height="350" alt="image" src="https://github.com/user-attachments/assets/557f258c-b0f1-4868-8a11-fa175039bb55" />
+
 
 ***OSHWLAB Viewing link --->  https://oshwlab.com/dhairyak/project_nxljfiwq***
 
@@ -20,8 +22,8 @@
 
 
 
-## PCB
-### Schematic & Routing
+## Images
+### Design
 
 
 <table>
@@ -33,20 +35,20 @@
   </tr>
   
   <td align="center">
-    <center><b> The Switches </b></center> 
-    <img src="https://github.com/user-attachments/assets/08171371-c653-4dd1-8574-386e1589639b" width="500" alt="schematic1">
+    <center><b> CAD  </b></center> 
+    <img src="https://github.com/user-attachments/assets/83b73c1b-093d-4017-9541-a2dab579d4b4" width="500" alt="schematic1">
     <center><b> Front Layer Routing </b></center>  
     <img src="https://github.com/user-attachments/assets/9815128c-d353-45f5-a5b5-4423fd33db91" width="1000" alt="PCB front">  
   <td align="center">
-     <center><b> The RGBs </b></center> 
-     <img src="https://github.com/user-attachments/assets/dc78b738-6e8c-487d-a492-112369d29792" width="500" alt="schematic1">
+     <center><b> 3D model </b></center> 
+     <img src="https://github.com/user-attachments/assets/86726fd7-fff2-4026-bca5-511899e38ed7" width="500" alt="schematic1">
      <center><b> Back Layer Routing </b></center>  
      <img src="https://github.com/user-attachments/assets/e752917d-6c10-4dd2-a1b9-8def7d42fdf6" width="1000" alt="PCB back">
   
   </tr>
   <table align="center">
   <tr align="center">
-  <td><img src="https://github.com/user-attachments/assets/e4c9e635-907b-41a7-b0ec-ed0d222508d4" width="400" alt="MCU zoom"></td>
+  <td><img src="https://github.com/user-attachments/assets/485d4f06-0681-4f18-a14b-7d370bd21791" width="400" alt="MCU zoom"></td>
   </tr>
   </table>
 </table>
@@ -54,18 +56,18 @@
 
 
 
-## Renders and CAD
+## IRL Build and Fails...
 
 <table>
   </tr>
-    <td><img src="https://github.com/user-attachments/assets/83b73c1b-093d-4017-9541-a2dab579d4b4" width="500" alt="Render25"></td>
-    <td><img src="https://github.com/user-attachments/assets/86726fd7-fff2-4026-bca5-511899e38ed7" width="500" alt="Render24"></td>
-    <td><img src="https://github.com/user-attachments/assets/7a216c62-20f0-40ac-a93f-ce510c443c80" width="500" alt="Render26"></td>
+    <td><img src="https://github.com/user-attachments/assets/557f258c-b0f1-4868-8a11-fa175039bb55" width="500" alt="Completed Failed Build"></td>
+    <td><img src="https://cdn.hackclub.com/01a2b750-147a-72fd-a2c9-a27cae7f2a30/image.png" width="500" alt="Extremelly bad AMS soldering"></td>
+    <td><img src="https://cdn.hackclub.com/01a2b750-eb8f-72fa-8c62-559f48750c1a/image.png" width="500" alt="Messed up USB C soldered"></td>
   </tr>
   </tr>
-    <td><img src="https://github.com/user-attachments/assets/ca8aa95b-fc8a-49e7-8ba8-890c046fb755" width="500" alt="Render23"></td>
-    <td><img src="https://github.com/user-attachments/assets/03d7c890-9ce9-44a0-b2d9-a6fcaa4b3285" width="500" alt="Render22"></td>
-    <td><img src="https://github.com/user-attachments/assets/485d4f06-0681-4f18-a14b-7d370bd21791" width="500" alt="Render17"></td>   
+    <td><img src="https://cdn.hackclub.com/01a2b751-ba7b-7396-a20b-223704be3f7a/image.png" width="500" alt="Shorted PCB"></td>
+    <td><img src="https://cdn.hackclub.com/01a2b752-3769-7a46-8a1f-b5e4f5e6d2b2/image.png" width="500" alt="Shorted USB C Colse-up"></td>
+    <td><img src="https://cdn.hackclub.com/01a2b753-1da2-7628-b73a-b8f9c26834ef/image.png" width="500" alt="Lifted gnd pad of the AMS 1117"></td>   
   </tr>
    
 </table>
@@ -185,6 +187,6 @@ This project is licensed under the MIT License — see the [LICENSE](LICENSE) fi
 
 - ***EasyEDA*** - For PCB design
 - ***FreeCAD*** - For designing the Case
-- ***JLCPCB*** - Will be using to manufacture the PCB
+- ***JLCPCB*** - To manufacture the PCB
 - **[APX HUB by @Gabouin](https://github.com/Gabouin/APX-USB-HUB)** - Readme template
 - **[INERTIA-102](https://github.com/Gusus169/INERTIA-102-The-Mechanical-Keyboard)** - Image formating
