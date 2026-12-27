@@ -22,7 +22,60 @@
 
 
 
+
+# IRL BUILD UPDATE->
+### (The build failed)..
+
+## What went wrong-
+
+
+So heres why the build failed, i basically had finally soldered all the parts... however as it turns out i did not have the right tools to solder the USB C port and so i used a soldering iron to do that... well as it turns out that was a bad idea, as it resulted in a little melted plastic over the pins hiding a short or two which then ended up ruining the port when i plugged it into the PC to flash the firmware... but that wasnt the only thing that went wrong... i had ordered the wrong AMS1117 footprint so i was forced to solder it using wires so that was messy but isnt the reason for the PCB shorting out.
+
+### What this means for the build.
+
+Well at this point in time i cant really desolder the USB-C port since i do not have a hot air station yet (trust me i have tried)... so i plan on replacing the USB C port next month or so when i have access to a hot air station.. but till then i cant do anything.
+
+### What i learnt from this failed build.
+
+This build hasent gone to waste though it has taught me a lot about how to do projects like this in the future... in the future i should always check the connections with a multimeter but unfortunately i didnt have one this time since i didnt think it was nessesary, i regret that decision and will be buying a multimeter to test future projects.
+
+This project also taught me that i should move ahead with projects slowly and order parts carefully since if i did that i would have not ordered the wrong AMS1117 footprint and would have saved a lot of time and effort that could have gone into fixing the USB C port (at least trying to)
+
+Well at then end i can just say that to whoever wishes to replicate this project, replicate it with immense care on which parts you buy and the equipment required for you to solder the connections if you are not getting PCBA.
+
+This project is a lesson to me for future builds for me to be more carefull with the components and solder connections.
+
+
+
+
+
 ## Images
+
+
+
+
+
+## IRL Build and Fails...
+
+<table>
+  </tr>
+    <td><img src="https://github.com/user-attachments/assets/557f258c-b0f1-4868-8a11-fa175039bb55" width="500" alt="Completed Failed Build"></td>
+    <td><img src="https://cdn.hackclub.com/01a2b750-147a-72fd-a2c9-a27cae7f2a30/image.png" width="500" alt="Extremelly bad AMS soldering"></td>
+    <td><img src="https://cdn.hackclub.com/01a2b750-eb8f-72fa-8c62-559f48750c1a/image.png" width="500" alt="Messed up USB C soldered"></td>
+  </tr>
+  </tr>
+    <td><img src="https://cdn.hackclub.com/01a2b751-ba7b-7396-a20b-223704be3f7a/image.png" width="500" alt="Shorted PCB"></td>
+    <td><img src="https://cdn.hackclub.com/01a2b752-3769-7a46-8a1f-b5e4f5e6d2b2/image.png" width="500" alt="Shorted USB C Colse-up"></td>
+    <td><img src="https://cdn.hackclub.com/01a2b753-1da2-7628-b73a-b8f9c26834ef/image.png" width="500" alt="Lifted gnd pad of the AMS 1117"></td>   
+  </tr>
+   
+</table>
+
+
+
+
+
+
 ### Design
 
 
@@ -54,23 +107,6 @@
 </table>
 
 
-
-
-## IRL Build and Fails...
-
-<table>
-  </tr>
-    <td><img src="https://github.com/user-attachments/assets/557f258c-b0f1-4868-8a11-fa175039bb55" width="500" alt="Completed Failed Build"></td>
-    <td><img src="https://cdn.hackclub.com/01a2b750-147a-72fd-a2c9-a27cae7f2a30/image.png" width="500" alt="Extremelly bad AMS soldering"></td>
-    <td><img src="https://cdn.hackclub.com/01a2b750-eb8f-72fa-8c62-559f48750c1a/image.png" width="500" alt="Messed up USB C soldered"></td>
-  </tr>
-  </tr>
-    <td><img src="https://cdn.hackclub.com/01a2b751-ba7b-7396-a20b-223704be3f7a/image.png" width="500" alt="Shorted PCB"></td>
-    <td><img src="https://cdn.hackclub.com/01a2b752-3769-7a46-8a1f-b5e4f5e6d2b2/image.png" width="500" alt="Shorted USB C Colse-up"></td>
-    <td><img src="https://cdn.hackclub.com/01a2b753-1da2-7628-b73a-b8f9c26834ef/image.png" width="500" alt="Lifted gnd pad of the AMS 1117"></td>   
-  </tr>
-   
-</table>
 
 
 
